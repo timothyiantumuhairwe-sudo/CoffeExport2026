@@ -1,0 +1,320 @@
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* NAVIGATION BAR */
+.navbar {
+    background-color: #4E2D1E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 40px;
+}
+
+.logo {
+    color: #D4AF37;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #D4AF37;
+}
+
+/* HOMEPAGE HERO */
+.hero {
+    position: relative;
+    height: 500px;
+}
+
+.hero img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 30px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+/* OVERVIEW */
+.overview {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.overview h2 {
+    color: #4E2D1E;
+    margin-bottom: 20px;
+}
+
+.overview p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+/* REGISTER BUTTON */
+.register-btn {
+    display: inline-block;
+    background-color: #D4AF37;
+    color: #4E2D1E;
+    padding: 13px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.register-btn:hover {
+    background-color: #4E2D1E;
+    color: white;
+}
+
+/* KEY HIGHLIGHTS */
+.highlights {
+    padding: 50px 30px;
+    text-align: center;
+    background-color: white;
+}
+
+.highlights h2 {
+    color: #4E2D1E;
+    margin-bottom: 30px;
+}
+
+.highlight-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.highlight-card {
+    background-color: #f8f5f0;
+    padding: 30px 20px;
+    width: 22%;
+    border-bottom: 5px solid #4E2D1E;
+    border-radius: 5px;
+}
+
+.highlight-card h3 {
+    color: #D4AF37;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* PAGE HEADINGS */
+.page-heading {
+    background-color: #4E2D1E;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.page-heading h1 {
+    color: #D4AF37;
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* PROGRAMME SECTION */
+.programme-section {
+    padding: 45px 30px;
+    text-align: center;
+}
+
+.programme-section h2 {
+    color: #4E2D1E;
+    margin-bottom: 25px;
+}
+
+/* GENERAL TABLE STYLING */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-bottom: 30px;
+}
+
+th {
+    background-color: #4E2D1E;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 13px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f0e8dd;
+}
+
+/* PROGRAMME DAY HEADINGS */
+.day-heading td {
+    background-color: #D4AF37;
+    color: #4E2D1E;
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* SPEAKER SECTION */
+.speakers-section {
+    padding: 45px 40px;
+    text-align: center;
+}
+
+.speakers-section h2,
+.additional-speakers h2 {
+    color: #4E2D1E;
+    margin-bottom: 30px;
+}
+
+/* SPEAKER CARDS */
+.speaker-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.speaker-card {
+    background-color: white;
+    width: 45%;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-bottom: 5px solid #4E2D1E;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.speaker-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.speaker-card h3 {
+    color: #4E2D1E;
+    margin-bottom: 8px;
+}
+
+.speaker-card h4 {
+    color: #D4AF37;
+    margin-bottom: 5px;
+}
+
+/* ADDITIONAL SPEAKERS */
+.additional-speakers {
+    padding: 40px 30px;
+    text-align: center;
+}
+
+/* CALL FOR PAPERS */
+.call-papers {
+    padding: 45px 40px;
+    background-color: white;
+}
+
+.call-papers h2 {
+    color: #4E2D1E;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.call-papers p {
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+.call-papers h3 {
+    color: #4E2D1E;
+    margin: 25px 0 15px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #4E2D1E;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 1.8;
+}
+
+footer h3 {
+    color: #D4AF37;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links a {
+        margin: 8px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .highlight-card {
+        width: 45%;
+    }
+
+    .speaker-card {
+        width: 100%;
+    }
+
+    .programme-section,
+    .additional-speakers {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 650px;
+    }
+}
